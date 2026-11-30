@@ -1,6 +1,6 @@
 # SIGTURK 2027 Shared Task
 
-The shared task evaluates cultural and linguistic understanding in Turkish, Azerbaijani, Uzbek, Kazakh, and Uyghur.
+The shared task evaluates cultural and linguistic understanding in Turkish, Azerbaijani, Uzbek, and Kazakh.
 
 [Website](https://sigturk2027.github.io/)
 
